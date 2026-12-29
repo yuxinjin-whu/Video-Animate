@@ -575,7 +575,6 @@ class AnimationPipeline(DiffusionPipeline):
         - init_latents                  : initial latents to begin with (used along with invert())
         - num_actual_inference_steps    : number of actual inference steps (while total steps is num_inference_steps) 
         """
-        print("pipeline:", kwargs)
         controlnet1 = self.controlnet1
         controlnet2 = self.controlnet2
 

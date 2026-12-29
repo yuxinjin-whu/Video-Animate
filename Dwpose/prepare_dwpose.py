@@ -62,12 +62,12 @@ def create_video(frames, fps, type):
 def infer():
 
     # # 1. 获取另一个文件夹中的视频列表
-    # exclude_folder = "/home/liuxinyi/jinyuxin/train_dwpose/"  # 不包含的视频文件夹路径
+    # exclude_folder = "excluded_videos/"  # 不包含的视频文件夹路径
     # exclude_videos = set(os.listdir(exclude_folder))
 
     # 1. 遍历文件夹下的所有视频
-    video_folder = "/home/liuxinyi/jinyuxin/DWPose/img/"  # 视频所在文件夹路径
-    output_folder = "/home/liuxinyi/jinyuxin/DWPose/img_dep/"  # 输出视频的文件夹路径
+    video_folder = "input_videos/"  # 视频所在文件夹路径
+    output_folder = "dwpose_videos/"  # 输出视频的文件夹路径
     videos = os.listdir(video_folder)
 
     for video in videos:

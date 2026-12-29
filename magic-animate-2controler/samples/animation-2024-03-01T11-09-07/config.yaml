@@ -1,10 +1,10 @@
-pretrained_model_path: /home/jinyuxin13/magic-animate-main/pretrained_models/stable-diffusion-v1-5
-pretrained_vae_path: /home/jinyuxin13/magic-animate-main/pretrained_models/sd-vae-ft-mse
-pretrained_controlnet_path1: /home/jinyuxin13/magic-animate-main/pretrained_models/MagicAnimate/densepose_controlnet
-pretrained_controlnet_path2: /home/jinyuxin13/magic-animate-main/pretrained_models/MagicAnimate/control_v11p_sd15_openpose
-pretrained_appearance_encoder_path: /home/jinyuxin13/magic-animate-main/pretrained_models/MagicAnimate/appearance_encoder
+pretrained_model_path: pretrained_models/stable-diffusion-v1-5
+pretrained_vae_path: pretrained_models/sd-vae-ft-mse
+pretrained_controlnet_path1: pretrained_models/MagicAnimate/densepose_controlnet
+pretrained_controlnet_path2: pretrained_models/MagicAnimate/control_v11p_sd15_openpose
+pretrained_appearance_encoder_path: pretrained_models/MagicAnimate/appearance_encoder
 pretrained_unet_path: ''
-motion_module: /home/jinyuxin13/magic-animate-main/pretrained_models/MagicAnimate/temporal_attention/temporal_attention.ckpt
+motion_module: pretrained_models/MagicAnimate/temporal_attention/temporal_attention.ckpt
 savename: null
 fusion_blocks: midup
 seed:
@@ -12,11 +12,11 @@ seed:
 steps: 25
 guidance_scale: 7.5
 source_image:
-- /home/jinyuxin13/datasets/00335.jpg
+- datasets/00335.jpg
 video_path:
-- /home/jinyuxin13/datasets/00335_densepose.mp4
+- datasets/00335_densepose.mp4
 video_path1:
-- /home/jinyuxin13/datasets/00335_dwpose.mp4
+- datasets/00335_dwpose.mp4
 inference_config: configs/inference/inference.yaml
 size: 640
 L: 16
